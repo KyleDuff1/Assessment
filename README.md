@@ -13,3 +13,7 @@ Tasks:
    2. Setup python and virtual environment for this app, remember to use the fixed `pyproject.toml`.
    3. How to run this app and how to access it without portforwarding.
 7. Push all the changes to your own repository on Github, and provide a link to your own repo in your submission in the last.
+
+
+Instruction:
+Install python3, then pip install all dependencies in the pyproject.toml file. Run the main.py file and then go to http://127.0.0.1:10030/ in your browser. That should bring up the correct site.
